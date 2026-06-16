@@ -195,13 +195,24 @@ def verify_and_init_tabs(service, spreadsheet_id):
 def get_sheets_service():
     spreadsheet_id = getattr(settings, 'GOOGLE_SHEETS_SPREADSHEET_ID', '')
     creds_path = getattr(settings, 'GOOGLE_SERVICE_ACCOUNT_JSON', '')
+    
+    # Try environment variable first for cloud-native deployment (like Render)
+    creds_json_data = os.getenv('GOOGLE_SERVICE_ACCOUNT_JSON_DATA', '')
 
-    if not spreadsheet_id or not creds_path or not os.path.exists(creds_path):
+    if not spreadsheet_id:
         return None, None
 
     try:
         scopes = ['https://www.googleapis.com/auth/spreadsheets']
-        creds = service_account.Credentials.from_service_account_file(creds_path, scopes=scopes)
+        
+        if creds_json_data:
+            info = json.loads(creds_json_data)
+            creds = service_account.Credentials.from_service_account_info(info, scopes=scopes)
+        elif creds_path and os.path.exists(creds_path):
+            creds = service_account.Credentials.from_service_account_file(creds_path, scopes=scopes)
+        else:
+            return None, None
+            
         service = build('sheets', 'v4', credentials=creds)
         
         # Verify connectivity by getting spreadsheet metadata
