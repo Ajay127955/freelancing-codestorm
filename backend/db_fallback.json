@@ -1,0 +1,98 @@
+{
+    "contacts": [
+        {
+            "name": "Patnala Veera Venkata Padmavathi",
+            "email": "padmavathis.patnala@gmail.com",
+            "message": "I Interest About Your Work, Can You Do The Project E-Commerce Website",
+            "timestamp": "2026-06-16 09:22:55",
+            "id": "1"
+        }
+    ],
+    "projects": [
+        {
+            "id": "1",
+            "title": "AI Email Tracking Engine",
+            "description": "An intelligent backend system that parses incoming emails, extracts action items, and schedules daily workflow tasks automatically like a personal assistant.",
+            "tech_stack": "Python, Django, OpenAI, IMAP, Celery",
+            "live_url": "https://email-tracker.codestorm.agency",
+            "github_url": "https://github.com/codestorm-agency/ai-email-tracker",
+            "image_url": "https://images.unsplash.com/photo-1557200134-90327ee9fafa?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+            "id": "2",
+            "title": "CodeStorm Platform",
+            "description": "A collaborative portal for young creators to build, share, and launch SaaS projects.",
+            "tech_stack": "Next.js, Node.js, Tailwind, MongoDB",
+            "live_url": "https://platform.codestorm.agency",
+            "github_url": "https://github.com/codestorm-agency/platform",
+            "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+            "id": "3",
+            "title": "Productive Flow Website",
+            "description": "An intuitive platform designed to track employee tasks, monitor work progress in real-time, and streamline team workflows.",
+            "tech_stack": "React, Node.js, Express, MongoDB, Tailwind",
+            "live_url": "https://productiveflow.codestorm.agency",
+            "github_url": "https://github.com/codestorm-agency/productive-flow",
+            "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80"
+        }
+    ],
+    "services": [
+        {
+            "id": "1",
+            "title": "Web Development",
+            "description": "We build lightning-fast, high-performance web applications using React, Django, and modern tech stacks.",
+            "icon": "globe"
+        },
+        {
+            "id": "2",
+            "title": "AI & Automation",
+            "description": "Integrating cutting-edge AI models (OpenAI, Gemini) into your business workflows to automate tasks.",
+            "icon": "cpu"
+        },
+        {
+            "id": "3",
+            "title": "UI/UX Design",
+            "description": "Crafting beautiful, interactive, and user-centric interfaces designed to wow your users.",
+            "icon": "palette"
+        }
+    ],
+    "team": [
+        {
+            "id": "1",
+            "name": "Ajay",
+            "role": "Founder & Lead Developer",
+            "bio": "Passionate 19-year-old developer focused on AI integrations, backend systems, and crafting responsive user experiences.",
+            "linkedin": "https://linkedin.com/in/ajay",
+            "github": "https://github.com/ajay",
+            "photo_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=300&q=80"
+        },
+        {
+            "id": "2",
+            "name": "Ram Venu",
+            "role": "Frontend Developer, Video Editor",
+            "bio": "Builds responsive user interfaces and creates engaging video content for projects and social media.",
+            "linkedin": "https://linkedin.com/in/ramvenu",
+            "github": "https://github.com/ramvenu",
+            "photo_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80"
+        },
+        {
+            "id": "3",
+            "name": "Swaroop",
+            "role": "Content Creator, AI Video Developer",
+            "bio": "Produces creative content and develops AI-powered videos to improve engagement and storytelling.",
+            "linkedin": "https://linkedin.com/in/swaroop",
+            "github": "https://github.com/swaroop",
+            "photo_url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80"
+        },
+        {
+            "id": "4",
+            "name": "Mahesh",
+            "role": "Social Media Handler, New Trend Explorer",
+            "bio": "Manages social media platforms, researches emerging trends, and identifies new opportunities for audience growth.",
+            "linkedin": "https://linkedin.com/in/mahesh",
+            "github": "https://github.com/mahesh",
+            "photo_url": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=80"
+        }
+    ]
+}

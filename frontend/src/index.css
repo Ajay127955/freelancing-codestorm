@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #050709;
+  --color-brand-surface: #0D1117;
+  --color-brand-card: #111827;
+  --color-brand-blue: #2563EB;
+  --color-brand-cyan: #00D4FF;
+  
+  --font-display: 'Sora', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #050709;
+    color: #9CA3AF;
+  }
+  body {
+    background-color: #050709;
+    color: #9CA3AF;
+    margin: 0;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.65; /* Increased line-height for body readability */
+    letter-spacing: 0.01em; /* Increased letter-spacing for body readability */
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    color: #FFFFFF;
+    font-weight: 700;
+    letter-spacing: -0.02em; /* Sora display tracking */
+    line-height: 1.25;
+  }
+}
+
+/* Custom premium design classes */
+.glassmorphism {
+  background: rgba(13, 17, 23, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glassmorphism-card {
+  background: rgba(17, 24, 39, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glassmorphism-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(37, 99, 235, 0.3);
+  box-shadow: 0 12px 30px -10px rgba(37, 99, 235, 0.25);
+}
+
+/* Shimmer animation keyframes for image loading */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, #0D1117 25%, #1F2937 50%, #0D1117 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
+
+/* Typewriter animation cursor */
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+.typewriter-cursor {
+  border-right: 2px solid #00D4FF;
+  animation: blink 0.75s step-end infinite;
+}
+
+/* Slide underline hover effect */
+.nav-link-hover {
+  position: relative;
+}
+.nav-link-hover::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #2563EB;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+.nav-link-hover:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+/* Glow effects */
+.glow-text-cyan {
+  text-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+}
+
+.glow-text-blue {
+  text-shadow: 0 0 15px rgba(37, 99, 235, 0.3);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050709;
+}
+::-webkit-scrollbar-thumb {
+  background: #111827;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}
+
+/* Ambient Glow Controls */
+.ambient-glow-on .radial-glow,
+.ambient-glow-on .dot-grid-bg {
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.ambient-glow-off .radial-glow,
+.ambient-glow-off .dot-grid-bg {
+  opacity: 0 !important;
+  transition: opacity 0.5s ease-in-out;
+}
+
+/* Custom Animation Keyframes & Classes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin-custom {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.animate-spin-custom {
+  animation: spin-custom 1s linear infinite;
+}
+

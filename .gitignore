@@ -1,0 +1,23 @@
+# Node dependencies and build folders
+**/node_modules/
+**/dist/
+
+# Python virtual environment and compiled code
+**/venv/
+**/*.pyc
+**/__pycache__/
+*.pyc
+
+# Local SQLite databases
+**/db.sqlite3
+
+# Credentials and environment secrets (CRITICAL)
+**/.env
+**/credentials.json
+
+# IDE config and logs
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
